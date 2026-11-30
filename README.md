@@ -92,7 +92,7 @@ npm run e2e       # браузерные тесты (Playwright + axe)
 
 Песочница публикуется на GitHub Pages; после каждого деплоя workflow проверяет опубликованную версию (`release-receipt`, сверка коммита) и гоняет e2e уже на живом адресе.
 
-Лицензия: MIT. Сделано с помощью Claude.
+Лицензия: MIT.
 
 ---
 
@@ -105,4 +105,4 @@ npm run e2e       # браузерные тесты (Playwright + axe)
 - `isInn`, `isSnils`, `isOgrn`, `isKpp`, `isBik`, `isBankAccount` — checksum validation of Russian tax and bank identifiers (arithmetic only; does not prove the entity exists).
 - `transliterate` (passport GOST R 52535.1, reversible ISO 9, URL slug), `normalizePhone`/`formatPhone` (+7), `humanizeDuration`/`relativeTime`.
 
-Install: `npm install @oleg4311/ru-kit` (the unscoped name was rejected by npm as too similar to `rukit`). GitHub releases also carry SHA-256 sums and build provenance (`gh attestation verify`). Live playground: https://oleg4311.github.io/ru-kit/. MIT licensed. Built with Claude.
+Install: `npm install @oleg4311/ru-kit` (the unscoped name was rejected by npm as too similar to `rukit`). GitHub releases also carry SHA-256 sums and build provenance (`gh attestation verify`). Live playground: https://oleg4311.github.io/ru-kit/. MIT licensed.
